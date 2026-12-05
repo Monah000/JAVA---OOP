@@ -23,7 +23,7 @@ public class Department {
         return Collections.unmodifiableList(new ArrayList<>(employees));
     }
 
-    /** Добавляет сотрудника (при необходимости переводя из другого отдела). Никогда не бросает исключений. */
+    /** Добавляет сотрудника  */
     public void addEmployee(Employee e) {
         if (e == null || employees.contains(e)) {
             return;
