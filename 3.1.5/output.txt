@@ -1,0 +1,2 @@
+java.awt.Point:           java.awt.Point[x=5,y=6]
+ru.student.geometry.Point: {5;6}
